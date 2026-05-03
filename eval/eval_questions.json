@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Analyze the impact of artificial intelligence on college students' employment structure",
+    "true_label": "scientific"
+  },
+  {
+    "question": "Briefly describe the key timeline and core battles of the European battlefield in World War II",
+    "true_label": "historical"
+  },
+  {
+    "question": "How can ordinary people make reasonable low-risk financial planning",
+    "true_label": "financial"
+  },
+  {
+    "question": "Introduce the scientific basis of daily healthy work and rest schedule",
+    "true_label": "general"
+  },
+  {
+    "question": "Explain the working principle of lithium-ion batteries in new energy vehicles",
+    "true_label": "scientific"
+  },
+  {
+    "question": "What were the main causes and consequences of the 2008 global financial crisis",
+    "true_label": "financial"
+  },
+  {
+    "question": "Outline the major events and significance of the Chinese Revolution of 1911",
+    "true_label": "historical"
+  },
+  {
+    "question": "What are some effective ways to improve sleep quality for students",
+    "true_label": "general"
+  },
+  {
+    "question": "How does machine learning technology affect the accuracy of weather forecasting",
+    "true_label": "scientific"
+  },
+  {
+    "question": "What are the key characteristics of a balanced investment portfolio for beginners",
+    "true_label": "financial"
+  },
+  {
+    "question": "What was the role of the Silk Road in promoting cultural exchange between East and West",
+    "true_label": "historical"
+  },
+  {
+    "question": "How to stay focused and productive during long study sessions",
+    "true_label": "general"
+  }
+]
